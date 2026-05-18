@@ -40,7 +40,9 @@ const Navbar = () => {
 
         </nav>
 
-        <Button className="hidden md:block">
+        <Button
+          href="tel:+8801919684611"
+          className=" md:block">
           Order Now
         </Button>
 

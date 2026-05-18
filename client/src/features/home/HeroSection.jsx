@@ -20,8 +20,8 @@ const HeroSection = () => {
             transition={{ duration: 0.6 }}
           >
 
-            <p className="text-orange-600 font-semibold mb-4">
-              Boyra Bazar Special
+            <p className="text-orange-600 text-3xl font-semibold mb-4">
+              Mithu Vaiyer 
             </p>
 
             <h1 className="text-5xl md:text-7xl font-extrabold leading-tight text-gray-900">
@@ -64,9 +64,9 @@ const HeroSection = () => {
           >
 
             <img
-              src="https://images.unsplash.com/photo-1604908176997-4310b7c6f0c5?q=80&w=1200&auto=format&fit=crop"
+              src="https://res.cloudinary.com/dejhl0l7a/image/upload/v1779113964/Chatpati_pbbvdo.jpg"
               alt="Shahi Chatpati"
-              className="rounded-3xl shadow-2xl h-[500px] object-cover"
+              className="rounded-3xl shadow-2xl h-[500px] object-contain"
             />
 
           </motion.div>

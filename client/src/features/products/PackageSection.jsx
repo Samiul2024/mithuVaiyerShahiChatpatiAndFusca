@@ -37,7 +37,7 @@ const PackageSection = () => {
                   {
                     pack.features.map((feature) => (
                       <li key={feature}>
-                        ? {feature}
+                        * {feature}
                       </li>
                     ))
                   }
