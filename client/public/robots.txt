@@ -1,0 +1,6 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://mithu-chatpati.vercel.app/sitemap.xml
+

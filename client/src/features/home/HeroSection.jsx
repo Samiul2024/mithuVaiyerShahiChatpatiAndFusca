@@ -1,7 +1,10 @@
 
 import { motion } from "framer-motion";
+
 import Container from "../../components/common/Container";
 import Button from "../../components/ui/Button";
+
+import businessInfo from "../../constants/businessInfo";
 
 const HeroSection = () => {
   return (
@@ -18,30 +21,38 @@ const HeroSection = () => {
           >
 
             <p className="text-orange-600 font-semibold mb-4">
-              Khulna Boyra Special
+              Boyra Bazar Special
             </p>
 
             <h1 className="text-5xl md:text-7xl font-extrabold leading-tight text-gray-900">
               Shahi
               <span className="text-orange-500 block">
-                Chatpati
+                Chatpati & Fuska
               </span>
-              & Fuska
             </h1>
 
             <p className="mt-6 text-lg text-gray-600 leading-relaxed">
-              Premium street food experience with authentic taste,
-              hygienic preparation and unforgettable flavor.
+              Authentic street food experience in Boyra Bazar with
+              premium taste, hygienic preparation and home delivery.
             </p>
 
-            <div className="mt-8 flex gap-4">
-              <Button>
-                Order Now
+            <div className="mt-8 flex flex-wrap gap-4">
+
+              <Button
+                href={businessInfo.whatsapp}
+                target="_blank"
+              >
+                Order On WhatsApp
               </Button>
 
-              <Button className="bg-black hover:bg-gray-800">
-                View Menu
+              <Button
+                href={businessInfo.facebook}
+                target="_blank"
+                className="bg-black hover:bg-gray-800"
+              >
+                Visit Facebook
               </Button>
+
             </div>
 
           </motion.div>
@@ -54,7 +65,7 @@ const HeroSection = () => {
 
             <img
               src="https://images.unsplash.com/photo-1604908176997-4310b7c6f0c5?q=80&w=1200&auto=format&fit=crop"
-              alt="Chatpati"
+              alt="Shahi Chatpati"
               className="rounded-3xl shadow-2xl h-[500px] object-cover"
             />
 

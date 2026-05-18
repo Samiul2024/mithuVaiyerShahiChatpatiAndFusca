@@ -1,5 +1,6 @@
 
 import Container from "../../components/common/Container";
+import SectionTitle from "../../components/common/SectionTitle";
 
 const VideoSection = () => {
   return (
@@ -7,36 +8,33 @@ const VideoSection = () => {
 
       <Container>
 
-        <div className="text-center mb-14">
+        <SectionTitle
+          title="Food Reels"
+          subtitle="Watch our customer experiences and food preparation"
+        />
 
-          <h2 className="text-4xl font-bold">
-            Customer Reactions
-          </h2>
+        <div className="flex flex-wrap justify-center gap-8">
 
-          <p className="mt-4 text-gray-400">
-            Watch our food experience
-          </p>
+          <div className="w-[320px] h-[570px] rounded-[30px] overflow-hidden shadow-2xl bg-gray-900">
 
-        </div>
-
-        <div className="grid md:grid-cols-2 gap-10">
-
-          <div className="aspect-video rounded-3xl overflow-hidden shadow-2xl">
             <iframe
               className="w-full h-full"
-              src="https://www.youtube.com/embed/dQw4w9WgXcQ"
-              title="Food Video"
+              src="https://www.facebook.com/plugins/video.php"
+              title="Food Reel"
               allowFullScreen
             />
+
           </div>
 
-          <div className="aspect-video rounded-3xl overflow-hidden shadow-2xl">
+          <div className="w-[320px] h-[570px] rounded-[30px] overflow-hidden shadow-2xl bg-gray-900">
+
             <iframe
               className="w-full h-full"
-              src="https://www.youtube.com/embed/dQw4w9WgXcQ"
-              title="Food Video"
+              src="https://www.facebook.com/plugins/video.php"
+              title="Food Reel"
               allowFullScreen
             />
+
           </div>
 
         </div>
