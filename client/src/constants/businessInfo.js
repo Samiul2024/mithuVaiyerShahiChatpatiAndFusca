@@ -14,7 +14,7 @@ const businessInfo = {
     "In front of Fisheries Building, Boyra Bazar, Khulna",
 
   delivery:
-    "Home delivery available. Minimum order ?100.",
+    "Home delivery available. Minimum order 100.",
 
   keywords: [
     "chatpati in boyra",

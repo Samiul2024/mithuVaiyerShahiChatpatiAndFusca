@@ -80,7 +80,7 @@ const ContactSection = () => {
                 </h3>
 
                 <p className="mt-4 text-orange-100 text-lg">
-                  Minimum order ?100
+                  Minimum order 100/-
                 </p>
 
               </div>

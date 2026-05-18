@@ -3,7 +3,7 @@ const packages = [
   {
     id: 1,
     title: "Solo Pack",
-    price: "?100",
+    price: "100",
     features: [
       "Special Fuska",
       "Fresh Ingredients",
@@ -14,7 +14,7 @@ const packages = [
   {
     id: 2,
     title: "Family Pack",
-    price: "?350",
+    price: "350",
     features: [
       "Chatpati + Fuska",
       "Family Combo",
@@ -25,7 +25,7 @@ const packages = [
   {
     id: 3,
     title: "Party Pack",
-    price: "?700",
+    price: "700",
     features: [
       "Large Quantity",
       "Event Friendly",

@@ -18,7 +18,7 @@ const DeliverySection = () => {
           </h2>
 
           <p className="mt-6 text-lg text-orange-100">
-            Minimum order ?100. Fast delivery with premium packaging
+            Minimum order 100/-. Fast delivery with premium packaging
             and authentic taste guaranteed.
           </p>
 

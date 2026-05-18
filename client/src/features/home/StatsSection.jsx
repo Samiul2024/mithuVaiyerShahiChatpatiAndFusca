@@ -21,7 +21,7 @@ const StatsSection = () => {
 
           <div>
             <h2 className="text-4xl font-extrabold text-orange-500">
-              5?
+              5*
             </h2>
 
             <p className="mt-2 text-gray-300">
