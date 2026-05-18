@@ -1,9 +1,18 @@
 
+import { useState } from "react";
 import { Link } from "react-router-dom";
+import { HiMenuAlt3, HiX } from "react-icons/hi";
+
 import Container from "../common/Container";
 import Button from "../ui/Button";
+import MobileMenu from "./MobileMenu";
+
+import navigation from "../../data/navigation";
 
 const Navbar = () => {
+
+  const [open, setOpen] = useState(false);
+
   return (
     <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm border-b border-orange-100">
 
@@ -17,17 +26,17 @@ const Navbar = () => {
 
         <nav className="hidden md:flex items-center gap-8 font-medium text-gray-700">
 
-          <a href="#products" className="hover:text-orange-500 transition">
-            Products
-          </a>
-
-          <a href="#reviews" className="hover:text-orange-500 transition">
-            Reviews
-          </a>
-
-          <a href="#contact" className="hover:text-orange-500 transition">
-            Contact
-          </a>
+          {
+            navigation.map((item) => (
+              <a
+                key={item.name}
+                href={item.href}
+                className="hover:text-orange-500 transition"
+              >
+                {item.name}
+              </a>
+            ))
+          }
 
         </nav>
 
@@ -35,7 +44,20 @@ const Navbar = () => {
           Order Now
         </Button>
 
+        <button
+          onClick={() => setOpen(!open)}
+          className="md:hidden text-3xl text-orange-500"
+        >
+          {
+            open
+              ? <HiX />
+              : <HiMenuAlt3 />
+          }
+        </button>
+
       </Container>
+
+      <MobileMenu open={open} />
 
     </header>
   );

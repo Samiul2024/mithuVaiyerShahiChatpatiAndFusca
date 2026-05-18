@@ -1,5 +1,8 @@
 
 import Container from "../../components/common/Container";
+import SectionTitle from "../../components/common/SectionTitle";
+
+import packages from "../../constants/packages";
 
 const PackageSection = () => {
   return (
@@ -7,79 +10,43 @@ const PackageSection = () => {
 
       <Container>
 
-        <div className="text-center mb-16">
-
-          <h2 className="text-4xl font-bold text-gray-900">
-            Special Packages
-          </h2>
-
-          <p className="mt-4 text-gray-600">
-            Perfect for friends and family
-          </p>
-
-        </div>
+        <SectionTitle
+          title="Special Packages"
+          subtitle="Perfect for friends and family"
+        />
 
         <div className="grid md:grid-cols-3 gap-8">
 
-          <div className="bg-white rounded-3xl p-10 shadow-xl border border-orange-100">
+          {
+            packages.map((pack) => (
+              <div
+                key={pack.id}
+                className="bg-white rounded-3xl p-10 shadow-xl border border-orange-100"
+              >
 
-            <h3 className="text-3xl font-bold text-orange-500">
-              Solo Pack
-            </h3>
+                <h3 className="text-3xl font-bold text-orange-500">
+                  {pack.title}
+                </h3>
 
-            <p className="mt-6 text-5xl font-extrabold">
-              ?100
-            </p>
+                <p className="mt-6 text-5xl font-extrabold">
+                  {pack.price}
+                </p>
 
-            <ul className="mt-8 space-y-4 text-gray-600">
+                <ul className="mt-8 space-y-4 text-gray-600">
 
-              <li>? Special Fuska</li>
-              <li>? Fresh Ingredients</li>
-              <li>? Premium Taste</li>
+                  {
+                    pack.features.map((feature) => (
+                      <li key={feature}>
+                        ? {feature}
+                      </li>
+                    ))
+                  }
 
-            </ul>
+                </ul>
 
-          </div>
-
-          <div className="bg-black text-white rounded-3xl p-10 shadow-2xl scale-105">
-
-            <h3 className="text-3xl font-bold text-orange-500">
-              Family Pack
-            </h3>
-
-            <p className="mt-6 text-5xl font-extrabold">
-              ?350
-            </p>
-
-            <ul className="mt-8 space-y-4 text-gray-300">
-
-              <li>? Chatpati + Fuska</li>
-              <li>? Family Combo</li>
-              <li>? Premium Packaging</li>
-
-            </ul>
-
-          </div>
-
-          <div className="bg-white rounded-3xl p-10 shadow-xl border border-orange-100">
-
-            <h3 className="text-3xl font-bold text-orange-500">
-              Party Pack
-            </h3>
-
-            <p className="mt-6 text-5xl font-extrabold">
-              ?700
-            </p>
-
-            <ul className="mt-8 space-y-4 text-gray-600">
-
-              <li>? Large Quantity</li>
-              <li>? Event Friendly</li>
-              <li>? Fast Delivery</li>
-
-            </ul>
-
-          </div>
+              </div>
+            ))
+          }
 
         </div>
 

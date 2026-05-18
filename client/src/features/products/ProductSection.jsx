@@ -1,6 +1,10 @@
 
 import Container from "../../components/common/Container";
+import SectionTitle from "../../components/common/SectionTitle";
+
 import ProductCard from "./ProductCard";
+
+import products from "../../constants/products";
 
 const ProductSection = () => {
   return (
@@ -11,37 +15,23 @@ const ProductSection = () => {
 
       <Container>
 
-        <div className="text-center mb-14">
-
-          <h2 className="text-4xl font-bold text-gray-900">
-            Our Special Items
-          </h2>
-
-          <p className="mt-4 text-gray-600">
-            Most loved street foods in Khulna
-          </p>
-
-        </div>
+        <SectionTitle
+          title="Our Special Items"
+          subtitle="Most loved street foods in Khulna"
+        />
 
         <div className="grid md:grid-cols-3 gap-8">
 
-          <ProductCard
-            title="Shahi Chatpati"
-            price="?120"
-            image="https://images.unsplash.com/photo-1625943555419-56a2cb596640?q=80&w=1200&auto=format&fit=crop"
-          />
-
-          <ProductCard
-            title="Special Fuska"
-            price="?100"
-            image="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?q=80&w=1200&auto=format&fit=crop"
-          />
-
-          <ProductCard
-            title="Family Package"
-            price="?350"
-            image="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200&auto=format&fit=crop"
-          />
+          {
+            products.map((product) => (
+              <ProductCard
+                key={product.id}
+                title={product.title}
+                price={product.price}
+                image={product.image}
+              />
+            ))
+          }
 
         </div>
 

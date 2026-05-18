@@ -10,9 +10,16 @@ import ContactSection from "../features/contact/ContactSection";
 import CtaSection from "../features/home/CtaSection";
 import FloatingButtons from "../features/home/FloatingButtons";
 
+import Seo from "../components/common/Seo";
+
 const HomePage = () => {
   return (
     <>
+
+      <Seo
+        title="Mithu Vaier Shahi Chatpati & Fuska"
+        description="Best fuska and shahi chatpati in Boyra Khulna with premium taste and fast delivery."
+      />
 
       <HeroSection />
 
