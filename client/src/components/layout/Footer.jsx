@@ -1,4 +1,3 @@
-
 import Container from "../common/Container";
 
 const Footer = () => {
@@ -12,11 +11,11 @@ const Footer = () => {
         </h2>
 
         <p className="mt-4 text-gray-400">
-          Authentic Taste • Hygienic Food • Khulna Boyra
+          Authentic Taste ï¿½ Hygienic Food ï¿½ Khulna Boyra
         </p>
 
         <p className="mt-6 text-sm text-gray-500">
-          © 2026 All Rights Reserved
+          ï¿½ 2026 All Rights Reserved
         </p>
 
       </Container>
