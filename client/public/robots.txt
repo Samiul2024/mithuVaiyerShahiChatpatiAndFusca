@@ -2,5 +2,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mithu-chatpati.vercel.app/sitemap.xml
+Sitemap: https://mithu-vaiyer-shahi-chatpati-and-fus.vercel.app/sitemap.xml
 
